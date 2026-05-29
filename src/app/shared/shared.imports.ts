@@ -6,7 +6,7 @@ import { NgOptimizedImage } from '@angular/common';
    Router
    ========================= */
 import { RouterModule } from '@angular/router';
-
+import { NgClass } from '@angular/common'; 
 /*Elementos de angular material*/
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
@@ -18,6 +18,23 @@ import {MatDatepickerModule} from '@angular/material/datepicker';
 import {MatSelectModule} from '@angular/material/select';
 import {MatNativeDateModule} from '@angular/material/core';
 import {MatCheckboxModule} from '@angular/material/checkbox';
+import {MatSidenavModule} from '@angular/material/sidenav';
+import {MatTableModule} from '@angular/material/table';
+import { MatPaginatorModule } from '@angular/material/paginator';
+/* Ngx Mask */
+import { NgxMaskDirective,NgxMaskPipe } from 'ngx-mask';
+
+import { MatSortModule } from '@angular/material/sort';
+import { MatTableDataSource } from '@angular/material/table';
+import { MatSort } from '@angular/material/sort';
+
+/* =========================
+    Gráficas
+   ========================= */
+// Modulo para las gráficas (ng2-charts ahora exporta directivas standalone)
+import { BaseChartDirective } from 'ng2-charts';
+
+
 
 /**
  * SHARED_IMPORTS
@@ -44,5 +61,14 @@ export const SHARED_IMPORTS = [
   MatDatepickerModule,
   MatSelectModule,
   MatNativeDateModule,
-  MatCheckboxModule
+  MatCheckboxModule,
+  MatSidenavModule,
+  MatTableModule,
+  MatPaginatorModule,
+  NgxMaskDirective,
+  NgxMaskPipe,
+  MatSortModule,
+  MatSort,
+  NgClass,
+  BaseChartDirective
 ];

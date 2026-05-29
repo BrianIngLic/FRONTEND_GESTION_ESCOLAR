@@ -205,6 +205,27 @@ p, span, label, input, button {
   }
 }
 
+.select-campus .d-flex.row {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  width: 100%;
+}
+
+.select-campus .d-flex.row mat-radio-group {
+  display: block !important;
+  width: 100% !important;
+}
+
+.select-campus mat-radio-button {
+  display: block !important;
+  width: 100% !important;
+  margin-bottom: 0.5rem;
+}
+
+.select-campus mat-radio-button:last-child {
+  margin-bottom: 0 !important;
+}
 
 .button {
   @include flex-center;
